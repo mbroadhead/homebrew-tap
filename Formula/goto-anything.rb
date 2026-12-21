@@ -3,7 +3,7 @@ class GotoAnything < Formula
   homepage "https://github.com/mbroadhead/goto-anything"
   # shortcut: ssh URL because the repo is private (works only with GitHub ssh access);
   # switch to a release tarball + sha256 once public
-  url "git@github.com:mbroadhead/goto-anything.git", using: :git, tag: "v0.1.0", revision: "e78953d2937dbb9df298a57b4c696f56e31bab61"
+  url "git@github.com:mbroadhead/goto-anything.git", using: :git, tag: "v0.2.0", revision: "635a5c85a7d2c23c5c273b2b2fe8ab9946ffbb3f"
 
   depends_on "fd"
   depends_on "fzf"
