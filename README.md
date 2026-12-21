@@ -1,7 +1,8 @@
 # mbroadhead/homebrew-tap
 
-Homebrew casks for my tools, published by each project's release workflow.
+Homebrew casks and formulae for my tools, published by each project's release workflow.
 
 ```sh
 brew install mbroadhead/tap/holt
+brew install mbroadhead/tap/goto-anything   # private for now: needs GitHub ssh access
 ```
